@@ -1,5 +1,5 @@
 Cloning a new remote
-SorSayyadi edited this page Mar 2, 2025 · [5 revisions](https://github.com/SorSayyadi/RC-Switch-easily-clone-any-remote/wiki/Cloning-a-new-remote/_history)
+SorSayyadi edited this page Mar 2, 2025 · (https://github.com/SorSayyadi/RC-Switch-easily-clone-any-remote/wiki/Cloning-a-new-remote/_history)
 Step by Step guide to receive a signal, find the sequence and clone a Remote Control
 
 I found that the main RC Switch library is hard for beginners, so I created this library so everyone can find the signals that their remotes send and replicate it and also I created this wiki page, It focuses on the essentials while keeping it easy to follow. This way you don't need to calculate pulse length or complicated ways of sending ones and zeros.
