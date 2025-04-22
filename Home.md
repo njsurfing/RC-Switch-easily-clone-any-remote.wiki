@@ -204,6 +204,7 @@ Example Code
 
 Here’s a complete example that you can also find in my rc-switch version and it demonstrates how to use the sendRaw function:
 
+
 #include <RCSwitch.h>
 
 RCSwitch mySwitch = RCSwitch();
@@ -229,6 +230,11 @@ void loop() {
     mySwitch.sendRaw(sequence, sequenceLength, 10);
     delay(10000);
 }
+
+
+
+
+
 
 Troubleshooting
 Signal Not Transmitted
